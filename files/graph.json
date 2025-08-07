@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    { "name": "LocalDateTable" },
+    { "name": "DIM - Ships" },
+    { "name": "DIM - Governments" },
+    { "name": "DIM - Crew" },
+    { "name": "FACT - Journeys" },
+    { "name": "DIM - Locations" }
+  ],
+  "links": [
+    { "target": "FACT - Journeys", "source": "LocalDateTable" },
+    { "target": "FACT - Journeys", "source": "DIM - Ships" },
+    { "target": "FACT - Journeys", "source": "DIM - Locations" },
+    { "target": "DIM - Locations", "source": "DIM - Governments" },
+    { "target": "DIM - Crew", "source": "DIM - Ships" }
+  ]
+}

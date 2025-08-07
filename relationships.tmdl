@@ -1,0 +1,20 @@
+relationship da9f077d-198c-46d6-92d0-4933e450c179
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'FACT - Journeys'.Date
+	toColumn: LocalDateTable_109c2c7d-532e-4e9c-81c2-46a1582d06a3.Date
+
+relationship AutoDetected_604b36b9-717b-4995-b3e2-e2c0b7bf6093
+	fromColumn: 'FACT - Journeys'.ShipKey
+	toColumn: 'DIM - Ships'.ShipKey
+
+relationship e29d357d-3af1-1811-df4b-c3f2cac5540f
+	fromColumn: 'FACT - Journeys'.DestinationKey
+	toColumn: 'DIM - Locations'.Location
+
+relationship AutoDetected_656ffece-77cf-4f75-bc5f-ee6528416697
+	fromColumn: 'DIM - Locations'.GovernmentKey
+	toColumn: 'DIM - Governments'.GovernmentKey
+
+relationship AutoDetected_c3a7d72d-54e6-4c0f-8db0-b20943321a36
+	fromColumn: 'DIM - Crew'.ShipKey
+	toColumn: 'DIM - Ships'.ShipKey
